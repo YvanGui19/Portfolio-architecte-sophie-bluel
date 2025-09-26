@@ -136,7 +136,7 @@ nav a.active {
   font-weight: 600;
 }
 
-/*********** Bannière ModeEdition ***********/
+/*********** MOD EDITING BANNER ***********/
 
 .bar-edit {
 	background-color: black;
@@ -182,7 +182,7 @@ nav a.active {
 	margin-bottom: 1em;
 }
 
-/* ÉDITION - bouton modifier */
+/* EDITING - BUTTON */
 .edit-projets {
     position: relative;
     text-align: center;
@@ -211,7 +211,11 @@ nav a.active {
     margin-right: 5px;
 }
 
-/* ÉDITION - modal */
+/* MODAL */
+
+.body.modal-open {
+	overflow: hidden;
+}
 
 .modal {
     display: none;
@@ -230,17 +234,19 @@ nav a.active {
     background-color: white;
     margin: 5% auto;
     padding: 50px 100px 10px 100px;
-    width: 50%;
-    max-width: 630px;
+    width: 30%;
+    max-width: 500px;
     border-radius: 10px;
 }
 
+/* MODAL TITLE */
 .modal-content h3 {
     text-align: center;
     margin-bottom: 40px;
 	font-size: 26px;
 }
 
+/* MODAL GALERY */
 .modal-images {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
@@ -264,10 +270,11 @@ nav a.active {
 	margin: 0 auto;
 }
 
+/* MODAL DELETION */
 .btn-delete {
 	position: absolute;
-  	top: 5px;
-  	right: 17px;
+  	top: 0.3em;
+  	right: 1em;
   	width: 24px;
   	height: 24px;
   	background-color: black;
@@ -280,10 +287,11 @@ nav a.active {
 }
 
 .btn-delete i {
-  font-size: 14px;
+  font-size: 1em;
   color: white;
 }
 
+/* MODAL ADD PICTURE */
 .wrapperAjoutPhoto {
 	display: flex;
 	justify-content: center;
@@ -309,6 +317,122 @@ nav a.active {
 	background-color: var(--color-submit-hover);
 }
 
+/* MODAL VIEW ADD PICTURE */
+.back-btn {
+    position: absolute;
+    left: 50px;
+    top: 25px;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.back-btn:hover {
+	color: #306685;
+}
+
+.add-photo-form {
+	width: 100%;
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+}
+
+.upload-zone {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 10px;
+	width: 100%;
+	height: 169px;
+	background-color: #E8F1F6;
+	color: #444444;
+	font-size: 10px;
+	font-family: 'Work Sans';
+	font-weight: 400;
+}
+
+.upload-zone i {
+	color: #B9C5CC;
+	font-size: 68px;
+	padding-top: 20px;
+}
+
+#btn-select-image {
+	color: #306685;
+	border: none;
+	border-radius: 50px;
+	background-color: #CBD6DC;
+	font-family: 'Work Sans';
+	font-size: 14px;
+	font-weight: 500;
+	padding: 10px 30px;
+	cursor: pointer;
+}
+
+#btn-select-image:hover {
+	background-color: #b5bfc4;
+}
+
+.add-photo-form label {
+	display: block;
+	text-align: left;
+	margin: 2em 0 1em 0;
+}
+
+.add-photo-form input, .add-photo-form select {
+	width: 100%;
+	height: 50px;
+	font-size: 1.2em;
+	border: none;
+	box-shadow: 0px 4px 14px rgba(0, 0, 0, 0.09);
+}
+
+.add-photo-form select {
+	background-color: white;
+}
+
+.separator {
+	width: 100%;
+	border-bottom: 1px solid #B3B3B3;
+	margin: 40px 0 20px 0;
+}
+
+.wrapperBtnValidate {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+	margin: 20px 0 30px 0;
+}
+
+#btn-validate {
+	background-color: var(--color-main);
+	border-radius: 60px;
+	border: none;
+	font-family: 'Syne';
+	font-size: 14px;
+	font-weight: 700;
+	color: white;
+	padding: 1px 80px;
+    height: 37px;
+	cursor: pointer;
+}
+
+#btn-validate:disabled {
+    background-color: #B3B3B3;
+    cursor: not-allowed;
+}
+
+#btn-validate:enabled {
+    background-color: var(--color-main);
+}
+
+#btn-validate:enabled:hover {
+	background-color: var(--color-submit-hover);
+}
+
+/* MODAL CLOSURE */
 .close {
     position: absolute;
     right: 40px;
@@ -323,7 +447,6 @@ nav a.active {
 }
 
 /* FILTERS */
-
 .container-filter {
 	justify-content: center;
     align-items: center;
